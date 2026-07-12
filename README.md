@@ -30,7 +30,7 @@ The Food Ordering System with AI-Powered Menu Search is a full-stack web applica
 - Relevance Scoring
 
 --> Development Tools
-- Visual Studio Code / Antigravity IDE
+- Visual Studio Code 
 - Git & GitHub
 - npm
 - Python Virtual Environment (venv)
